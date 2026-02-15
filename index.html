@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Student Performance Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI-Based Student Performance Prediction Portal</h1>
+
+    <!-- FORM -->
+    <div class="card">
+        <h2>Enter Student Details</h2>
+
+        <form id="predictionForm">
+            <label>Attendance (%)</label>
+            <input type="number" id="attendance" required>
+
+            <label>Previous Marks (%)</label>
+            <input type="number" id="marks" required>
+
+            <label>Assignments Completed (%)</label>
+            <input type="number" id="assignments" required>
+
+            <label>Study Hours per Day</label>
+            <input type="number" id="studyHours" required>
+
+            <button type="submit">Predict Performance</button>
+        </form>
+    </div>
+
+    <!-- RESULT -->
+    <div class="card result" id="resultCard">
+        <h2>Prediction Result</h2>
+        <p id="score"></p>
+        <p id="performance"></p>
+        <p id="suggestion"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
